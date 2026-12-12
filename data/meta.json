@@ -1,7 +1,7 @@
 {
   "wind_source": "wind_speed_100m",
-  "anchor_date": "2026-12-11",
-  "issue_date": "2026-12-11",
+  "anchor_date": "2026-12-12",
+  "issue_date": "2026-12-12",
   "model_version": "hgb-q-v2.1",
-  "generated_at": "2026-12-11T06:02:35.978257+00:00"
+  "generated_at": "2026-12-12T06:00:21.257234+00:00"
 }
